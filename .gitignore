@@ -2,3 +2,6 @@
 Thumbs.db
 *.tmp
 .netlify/
+
+# skills entregues soltas via Drive, não fazem parte do marketplace do GitHub
+/drive/
