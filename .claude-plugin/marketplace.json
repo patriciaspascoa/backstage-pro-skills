@@ -10,11 +10,23 @@
     {
       "name": "pagina-de-vendas",
       "description": "Cria páginas de vendas que convertem (MD primeiro, HTML após aprovação) ou audita páginas existentes a partir de texto, HTML ou link publicado.",
-      "author": {
-        "name": "Patrícia Sales"
-      },
+      "author": { "name": "Patrícia Sales" },
       "source": "./pagina-de-vendas",
       "category": "sales"
+    },
+    {
+      "name": "radar-gap-produto",
+      "description": "Mapeia gaps reais de mercado e gera hipóteses de produto por nível de ticket (baixo, médio, alto), ancoradas em sinais reais do nicho, não em achismo.",
+      "author": { "name": "Patrícia Sales" },
+      "source": "./radar-gap-produto",
+      "category": "strategy"
+    },
+    {
+      "name": "faxina-digital",
+      "description": "Audita pastas indicadas e gera relatório com duplicatas, arquivos soltos, inconsistências de nomenclatura e mapa de tamanho, sem executar exclusão ou movimentação.",
+      "author": { "name": "Patrícia Sales" },
+      "source": "./faxina-digital",
+      "category": "productivity"
     }
   ]
 }
